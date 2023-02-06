@@ -7,7 +7,7 @@ January 16th, 2023 at 5:00 PM
 
 | Member Name  | Is Present |
 | :----------- | :--------: |
-| Ovais Azeen |           |
+| Ovais Azeen |        ✔    |
 | Hened Saade |     ✔      |
 | Ilyas Hassan |     ✔      |
 | Zayd Ghazal |     ✔      |
