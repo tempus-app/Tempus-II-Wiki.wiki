@@ -7,11 +7,11 @@ January 29th, 2023 at 5:00 PM
 
 | Member Name  | Is Present |
 | :----------- | :--------: |
-| Ovais Azeen |     ✔      |
+| Ovais Azeem |        ✔    |
 | Hened Saade |     ✔      |
+| Alexander Choukeir |     ✔      |
 | Ilyas Hassan |     ✔      |
 | Zayd Ghazal |     ✔      |
-| Alexander Choukeir|     ✔      |
 
 ## 📓 Notes from Meeting (Discussion)
 <ul>
