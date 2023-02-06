@@ -1,4 +1,4 @@
-# 💼 Tempus Wiki 
+# 💼 Tempus II Wiki 
 
 All documentation related to the development of our capstone project, Tempus II. 
 The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/server)
@@ -17,8 +17,9 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### 🏎️ [Project Roadmap - Phase 2](https://docs.google.com/spreadsheets/d/1KMo8OYohnQjYRqxFNJxQ3OPa_rz4jJEb9QuvDRwH1B4/edit#gid=0) 
 
-- #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
+- #### [🗓️ Meeting Minutes](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meetings)
 
+- #### [🗓️ Client Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
 - #### [Initial Requirements](https://sharing.clickup.com/l/h/4-20378750-1/6a8967dd3383d5c)
 
 
