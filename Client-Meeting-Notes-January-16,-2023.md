@@ -7,14 +7,14 @@ January 16th, 2023 at 5:00 PM
 
 | Member Name  | Is Present |
 | :----------- | :--------: |
-| Ovais Azeen |        ✔    |
+| Ovais Azeem |        ✔    |
 | Hened Saade |     ✔      |
+| Alexander Choukeir |     ✔      |
 | Ilyas Hassan |     ✔      |
 | Zayd Ghazal |     ✔      |
-| Alexander Choukeir|     ✔      |
 
 ## 📓 Notes from Meeting (Discussion)
-The timesheet functionality shall be built on top of the previous application
+The timesheet functionality shall be built on top of the previous application.
 
 Resources are assigned to projects, we must implement a feature which allows them to be billed for their work.
 
@@ -23,26 +23,26 @@ The already built database already has data regarding who’s working on what. T
 He showed us the test website for the current timesheet application that they use. Our job will be to implement the important functionality he pointed out from that application into the application built by the previous capstone team.
 
 Client = Company
-There are people who are created as client representatives/managers
+There are people who are created as client representatives/managers.
 
-Tempus 1 more or less recreated the Employees and Organization section of the website. (the major feature accomplished was different types of users, can create multiple users and different types of users)
+Tempus 1 more or less recreated the Employees and Organization section of the website (the major feature accomplished was different types of users, can create multiple users and different types of users).
 
-Each user has different permissions which allows them to see different things
+Each user has different permissions which allows them to see different things.
 
 Resources are people (contractors) CAL can assign to a project depending on their skillset and the requirements for the client’s project, their resume’s are available to view on the Tempus 1 website.
-Tempus 1 allows users to save their resume’s and be assigned to projects
+Tempus 1 allows users to save their resume’s and be assigned to projects.
 
-Tempus 1 allows resources to be assigned to projects, now we need to add a timeshare feature in order to allow them to be charged for their work depending on the hours they spend working on the project/
+Tempus 1 allows resources to be assigned to projects, now we need to add a timeshare feature in order to allow them to be charged for their work depending on the hours they spend working on the project.
 
 User Settings/ Roles and Permissions
 
-“User” can be -> Client Representative, Employee, Supervisor
+“User” can be -> Client Representative, Employee, Supervisor.
 
-Employee can only submit timesheets, change their timesheet (once submitted, sent to supervisor, supervisor then reviews and approves it, then each of the client representatives for the project is emailed with the timesheet and are asked to approve)
+Employee can only submit timesheets, change their timesheet (once submitted, sent to supervisor, supervisor then reviews and approves it, then each of the client representatives for the project is emailed with the timesheet and are asked to approve).
 
-Supervisor: can look at their timesheet, approve it -> then timesheet needs to be approved by client of the project
+Supervisor: can look at their timesheet, approve it -> then timesheet needs to be approved by client of the project.
 
-Client Representatives, can only see the projects that they are approving for 
+Client Representatives, can only see the projects that they are approving for. 
 
 
 
