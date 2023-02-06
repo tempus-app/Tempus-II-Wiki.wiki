@@ -8,13 +8,13 @@ February 5th, 2023 at 5:00 PM
 
 ## 😀 Participants
 
-| Member Name        | Is Present |
-| :----------------- | :--------: |
-| Ovais Azeen        |     ✔      |
-| Hened Saade        |     ✔      |
-| Ilyas Hassan       |     ✔      |
-| Zayd Ghazal        |     ✔      |
+| Member Name  | Is Present |
+| :----------- | :--------: |
+| Ovais Azeem |        ✔    |
+| Hened Saade |     ✔      |
 | Alexander Choukeir |     ✔      |
+| Ilyas Hassan |     ✔      |
+| Zayd Ghazal |     ✔      |
 
 ## 📓 Notes from Meeting (Discussion)
 
