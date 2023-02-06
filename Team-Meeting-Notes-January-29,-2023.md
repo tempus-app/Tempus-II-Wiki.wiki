@@ -15,7 +15,7 @@ January 29th, 2023 at 5:00 PM
 
 ## 📓 Notes from Meeting (Discussion)
 <ul>
-    <li>Discussing the start of the first sprint (January 29 - February 12)</li>
+    <li>Discussed the start of the first sprint (January 29 - February 12)</li>
     <li>We will be using 2 week sprints</li>
     <li>We will be meeting once a week on Sundays to discuss our progress (Stand Up)</li>
     <li>Every two weeks will be sprint planning</li>
