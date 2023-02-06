@@ -1,1 +1,32 @@
-Welcome to the Tempus-II-Wiki wiki!
+# 💼 Tempus Wiki 
+
+All documentation related to the development of our capstone project, Tempus II. 
+The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/server)
+
+## 🎛️ Internal Wiki 
+
+- #### 💡 Project Overview
+
+   - #### [🔥 Project Outline](https://github.com/t06-capstone/wiki/wiki/Project-Outline) 
+
+   - #### [🌵 Team Organization](https://github.com/t06-capstone/wiki/wiki/Team-Organization)
+
+- #### [💼 Key Stakeholders & Goals](https://github.com/tempus-app/wiki/wiki/Key-Stakeholders-and-Goals)
+
+- #### 🏎️ [Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/wiki/wiki/Project-Roadmap)
+
+- #### 🏎️ [Project Roadmap - Phase 2](https://docs.google.com/spreadsheets/d/1KMo8OYohnQjYRqxFNJxQ3OPa_rz4jJEb9QuvDRwH1B4/edit#gid=0) 
+
+- #### [🗓️ Meeting Notes](https://github.com/t06-capstone/wiki/wiki/Team-Meetings)
+
+- #### [Initial Requirements](https://sharing.clickup.com/l/h/4-20378750-1/6a8967dd3383d5c)
+
+
+## 💻 Software
+
+- #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
+- #### 🏠 [Architecture](https://github.com/tempus-app/tempus#-technical-details)
+
+- #### [🎨 Design](https://github.com/tempus-app/wiki/wiki/Design-System) 
+
+- #### 🗒️ [Documentation](https://github.com/tempus-app/tempus/blob/main/README.md)
