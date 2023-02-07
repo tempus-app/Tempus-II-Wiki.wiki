@@ -6,4 +6,5 @@ Winter 2023
 | Jan 16th 2023 | 💼 Client                    | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-January-16,-2023) 
 | Jan 29th 2023 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-January-29,-2023)
 | Feb 5th 2023 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-January-29,-2023)
+| Feb 6th 2023 | 💼 Client                    | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-February-16,-2023) 
 
