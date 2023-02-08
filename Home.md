@@ -19,7 +19,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [🗓️ Meeting Minutes](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meetings)
 
-- #### [Initial Requirements](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Requirements_V2_-_Tempus_II)
+- #### [Initial Requirements](https://github.com/tempus-app/Tempus-II-Wiki/blob/main/requirements/Requirements_V2_-_Tempus_II.pdf)
 
 - #### [User Stories](https://github.com/tempus-app/Tempus-II-Wiki/wiki/User_Stories_V2_-_Tempus_II)
 
