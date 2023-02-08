@@ -21,7 +21,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [Initial Requirements](https://github.com/tempus-app/Tempus-II-Wiki/blob/main/requirements/Requirements_V2_-_Tempus_II.pdf)
 
-- #### [User Stories](https://github.com/tempus-app/Tempus-II-Wiki/wiki/User_Stories_V2_-_Tempus_II)
+- #### [User Stories](https://github.com/tempus-app/Tempus-II-Wiki/blob/main/user-stories/User_Stories_V2_-_Tempus_II.pdf)
 
 
 ## 💻 Software
