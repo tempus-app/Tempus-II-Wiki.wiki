@@ -23,6 +23,8 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [User Stories](https://github.com/tempus-app/Tempus-II-Wiki/blob/main/user-stories/User_Stories_V2_-_Tempus_II.pdf)
 
+- #### [Jira](https://tempest2.atlassian.net/jira/software/c/projects/T2/boards/1/backlog?view=detail&selectedIssue=T2-4&issueLimit=100)
+
 
 ## 💻 Software
 
