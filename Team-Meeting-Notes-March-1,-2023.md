@@ -11,8 +11,8 @@ March 1th, 2023 at 6:00 PM
 | Member Name  | Is Present |
 | :----------- | :--------: |
 | Ovais Azeem |      ✔      |
-| Hened Saade |           |
-| Alexander Choukeir |           |
+| Hened Saade |         ✔  |
+| Alexander Choukeir |        ✔   |
 | Ilyas Hassan |      ✔     |
 | Zayd Ghazal |     ✔      |
 
