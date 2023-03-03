@@ -10,4 +10,5 @@ Winter 2023
 | Feb 8th 2023 | ✏️ Planning - UI/UX                    | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-February-8,-2023) 
 | Feb 9th 2023 | 💼 Client                    | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-February-9,-2023) 
 | Feb 12th 2023 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-February-12,-2023)
+| March 1st 2023 | ⚙️ Organization             | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-March-1,-2023)
 | March 2nd 2023 | 💼 Client             | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-March-2,-2023)
