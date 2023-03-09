@@ -20,5 +20,6 @@ March 8th, 2023 at 4:00 PM
 
 <ul>
     <li>Starting implementation of the UI</li>
-    <li>Refine Figma files</li>
+    <li>Refined Figma files</li>
+    <li>Discussed UI implementation details</li>
 </ul>
