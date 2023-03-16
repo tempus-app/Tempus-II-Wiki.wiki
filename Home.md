@@ -15,8 +15,6 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### 🏎️ [Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Project-Roadmap-(Tempus-2))
 
-- #### 🏎️ [Project Roadmap - Phase 2](https://docs.google.com/spreadsheets/d/1KMo8OYohnQjYRqxFNJxQ3OPa_rz4jJEb9QuvDRwH1B4/edit#gid=0) 
-
 - #### [🗓️ Meeting Minutes](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meetings)
 
 - #### [Initial Requirements](https://github.com/tempus-app/Tempus-II-Wiki/blob/main/requirements/Requirements_V2_-_Tempus_II.pdf)
