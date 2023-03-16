@@ -7,9 +7,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### 💡 Project Overview
 
-   - #### [🔥 Project Outline](https://github.com/t06-capstone/wiki/wiki/Project-Outline) 
-
-   - #### [🌵 Team Organization](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Organization)
+   - #### [🌵 Team Organization and Project Outline](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Organization)
 
 - #### [💼 Key Stakeholders & Goals](https://github.com/tempus-app/wiki/wiki/Key-Stakeholders-and-Goals)
 
