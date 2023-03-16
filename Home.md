@@ -13,7 +13,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [💼 Key Stakeholders & Goals](https://github.com/tempus-app/wiki/wiki/Key-Stakeholders-and-Goals)
 
-- #### 🏎️ [Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/wiki/wiki/Project-Roadmap-(Tempus-2))
+- #### 🏎️ [Project Roadmap (Timeline, Deliverables)](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Project-Roadmap-(Tempus-2))
 
 - #### 🏎️ [Project Roadmap - Phase 2](https://docs.google.com/spreadsheets/d/1KMo8OYohnQjYRqxFNJxQ3OPa_rz4jJEb9QuvDRwH1B4/edit#gid=0) 
 
