@@ -33,12 +33,12 @@ This project is built upon the work of a previous team who incorporated features
     - Business owners can generate billing and cost reports
     - Supervisors and Client Representatives and approve or reject timesheets 
 
-- Benefit to Customer
+### Benefit to Customer
   - Able to keep track of their hours worked and be sure they are being adequately billed for their hours worked
 
-- Key things to accomplish
+### Key things to accomplish
   - Timesheet system to manage timesheets, generate billing and cost reports, approve or reject timesheets
-- Criteria for success
+### Criteria for success
   - Application contains all the features listed above
 
 
