@@ -19,7 +19,7 @@ March 16th, 2023 at 5:30 PM
 ## 📓 Notes from Meeting (Discussion)
 
 <ul>
-   Agenda:
+   **Agenda:**
     <li>Discuss the progress made in the coding phase</li>
     <li>Update on UI development</li>
     <li>Review ER Diagram</li>
@@ -27,7 +27,7 @@ March 16th, 2023 at 5:30 PM
 </ul>
 
 <ul>
-Discussion:
+**Discussion:**
 
 <t>
 <li>Ilyas updated everyone on his progress, stating that he was going into the coding phase and had created all the necessary models and entities. He is now trying to reflect these into the postgresql database to ensure it worked, with a few errors encountered.</li>
@@ -42,7 +42,7 @@ Discussion:
 
 
 <ul>
-Action Items:
+**Action Items:**
 <li>Simulate at least one record to review table structure</li>
 <li>Update on database and UI progress</li>
 </ul>
