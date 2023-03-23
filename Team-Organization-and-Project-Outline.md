@@ -56,7 +56,8 @@ Same as previous team:
 
 ### ⚖️ Legal and social Issues
 - Employees should not have access to privileged billing information
-- Clients should not have access to information related to other clients.
+- Clients should not have access to information related to other clients
+- Employees should not be able to see the timesheets of other employees
 
 
 ### 🛣️ Initial Plan for First Release
