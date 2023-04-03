@@ -25,5 +25,5 @@ April 2nd, 2023 at 5:00 PM
  <li>Re-arranged structure of files</li>
  <li>Discussed about further implementation</li>
  <li>Adding timesheet addition feature</li>
- <li>Debugging error with dynamically displaying dates /li>
+ <li>Debugging error with dynamically displaying dates</li>
 </ul>
