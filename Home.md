@@ -28,8 +28,8 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 ## 💻 Software
 
 - #### [Conventions](https://github.com/tempus-app/wiki/wiki/General-Conventions)
-- #### 🏠 [Architecture](https://github.com/tempus-app/tempus#-technical-details)
+- #### 🏠 [Architecture](https://github.com/tempus-app/tempus#-technical-details) - Same as previous team
 
-- #### [🎨 Design](https://github.com/tempus-app/wiki/wiki/Design-System) 
+- #### [🎨 Design](https://github.com/tempus-app/wiki/wiki/Design-System) - Same UI conventions as previous team
 
 - #### 🗒️ [Documentation](https://github.com/tempus-app/Tempus-II-Wiki#readme)
