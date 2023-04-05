@@ -22,7 +22,7 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [Jira](https://tempest2.atlassian.net/jira/software/c/projects/T2/boards/1/backlog?view=detail&selectedIssue=T2-4&issueLimit=100)
 
-- #### [Confluence](https://tempest2.atlassian.net/wiki/spaces/SD/overview)
+- #### [Confluence](https://tempest2.atlassian.net/wiki/spaces/SD/overview) - UI Designs, Requirements, User Stories
 
 
 ## 💻 Software
