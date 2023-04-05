@@ -32,4 +32,4 @@ The wiki structure was inspired by [AgoraCloud](https://github.com/AgoraCloud/se
 
 - #### [🎨 Design](https://github.com/tempus-app/wiki/wiki/Design-System) 
 
-- #### 🗒️ [Documentation](https://github.com/tempus-app/tempus/blob/main/README.md)
+- #### 🗒️ [Documentation](https://github.com/tempus-app/Tempus-II-Wiki#readme)
