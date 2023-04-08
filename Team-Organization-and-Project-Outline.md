@@ -6,8 +6,10 @@
   - Meeting with Client Each Thursday
   - Weekly Checkin in Sunday (Standup) 
 ## 🧰 Tools
-  - Documentation to be held on Wiki
+  - Documentation to be held on Github and Confluence
   - Jira to track sprints 
+  - Figma to design UI
+
 ## 🔨 Roles
 
 | Member Name                                  | Project Manager | UI/UX Designer | QA | Architect | DevOps | Developer |Requirements Manager |
