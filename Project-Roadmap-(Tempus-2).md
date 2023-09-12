@@ -13,4 +13,9 @@
 
 # Phase 3 (September - October) (Reports and Billing):
 
+* Finish coding the UI for cost/billing reports pages
+* Refine Timesheet approvals from supervisor and client
+* Make changes to UI based on client feedback
+* Add notifications to supervisors, clients, and employees regarding timesheet status
+
 # Phase 4 (November) (Testing):
