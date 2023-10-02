@@ -4,7 +4,7 @@ September 25th, 2023 at 4:00 PM
 
 ## ⏰ Duration
 
-3 hour
+2 hour
 
 ## 😀 Participants
 
