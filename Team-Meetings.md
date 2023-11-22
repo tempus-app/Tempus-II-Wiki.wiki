@@ -42,6 +42,7 @@ Fall 2023
 | Oct 19th 2023 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-October-19,-2023)
 | Oct 30th 2023 | 💼 Client           | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-October-30,-2023)
 | Nov 13th 2023 | 💼 Client           | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Client-Meeting-Notes-November-13,-2023)
+| Nov 22nd 2023 | ⚙️ Organization              | [🔗](https://github.com/tempus-app/Tempus-II-Wiki/wiki/Team-Meeting-Notes-November-22,-2023)
 
 
 
